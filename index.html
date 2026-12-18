@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dar es Salaam | Area screening</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1d3531;background:#f4f3eb}main{display:flex;height:100vh}aside{width:380px;min-width:320px;overflow:auto;padding:28px;background:#f8f8f2;box-shadow:4px 0 25px #12251d33;z-index:500}#map{flex:1;min-height:300px;background:#163731}.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#527369}h1{font-size:27px;line-height:1.1;margin:8px 0 12px}h2{font-size:14px;margin:24px 0 10px}.intro{font-size:13px;color:#405c53}.notice{background:#e7eee6;border-left:3px solid #4f816d;padding:12px;font-size:12px;color:#2b4c41}.area{display:block;width:100%;text-align:left;border:1px solid #d6e1d9;background:white;border-radius:10px;padding:12px;margin:7px 0;color:#24473d;font:inherit;cursor:pointer}.area:hover,.area.active{border-color:#38846a;background:#e5f1e9}.area small{display:block;color:#617b70}.details{background:white;border-radius:12px;padding:15px;margin-top:16px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.details h2{margin:0 0 8px;font-size:18px;line-height:1.2}.details a,.intro a{color:#146f5b}.muted{font-size:12px;color:#637c72}.leaflet-container{font:14px -apple-system,BlinkMacSystemFont,sans-serif}@media(max-width:700px){main{height:auto;min-height:100vh;flex-direction:column-reverse}aside{width:100%;min-width:0;max-height:54vh}#map{height:46vh;flex:none}}
+</style></head><body><main><aside><div class="eyebrow">Dar es Salaam · Tanzania</div><h1>Area screening</h1><p class="intro">Explore the potential areas and their sources. Select an area on the map or in the list.</p><div class="notice">Exploratory draft: pins are approximate area references, not surveyed plots or flood boundaries. Asking prices are not transaction values. Verify title, services and current flood risk before decisions.</div><h2>Areas</h2><nav id="list" aria-label="Areas"></nav><section id="details" class="details"><h2>Select an area</h2><span class="muted">Source details and any listing prices appear here.</span></section><h2>Flood scenarios</h2><p id="context" class="intro"></p><p class="muted">Static snapshot from the My Maps draft. Source dates and checks are retained where available.</p></aside><div id="map" aria-label="Interactive map of area references"></div></main>
+<script id="kml" type="application/xml">
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Dar es Salaam: flood and land screening</name>
+    <description><![CDATA[Exploratory map, not a parcel-level flood or land valuation. Pins are approximate areas, not surveyed plots. Asking prices are not transaction values. Verify boundaries, title, zoning, drainage, services and current flood risk before buying. Sources and dates are in each pin. Separate exploratory flood scenario layers: University of Turku coursework "Dar es Salaam flood", updated 29 Nov 2020; coverage and current accuracy are not verified. Open in ArcGIS: https://www.arcgis.com/apps/mapviewer/index.html?webmap=1b93bfbb4662467bb2981531192fbefa]]></description>
+    <Style id="icon-1899-0288D1-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-0288D1">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0288D1-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0288D1-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Area references: flood, plans and listings</name>
+      <Placemark>
+        <name>Msimbazi River Delta</name>
+        <description><![CDATA[Approximate area marker, not a parcel or flood boundary. The World Bank's Msimbazi Basin Development Project (P169425) describes plans for river hydraulic capacity, floodwater detention, resilient transport infrastructure and land regeneration. Flooding, watershed degradation and encroachment are identified issues. Verify implementation and resettlement status locally. Source page checked 18 Dec 2026; its last update date was not identified. Source: https://www.worldbank.org/en/brief/2023/03/24/msimbazi-basin-development-project#tab-tab-2]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <Point>
+          <coordinates>
+            39.2786027,-6.7942949,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Buyuni Beach - Kigamboni</name>
+        <description>Area reference only: this beach marker is NOT the listed plot. BE FORWARD Homes ref 109816 describes land in Buyuni, Pemba Mnazi ward, Mayenge, Kimbiji, Kigamboni. Listed 15 Dec 2026; checked 18 Dec 2026. 7,512 sqm; asking TZS 75,000,000 (displayed USD 27,110). This is an asking price, not a market valuation. Parcel location, flood risk, title, zoning and services unverified. Post-mitigation value unavailable. Listing: https://homes.beforward.jp/detail/buy/land/all/tanzania/dar-es-salaam/kigamboni/all/0-bedroom/109816</description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <Point>
+          <coordinates>
+            39.5225622,-7.1336093,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kigogo area — listing 71547 (approximate)</name>
+        <description>Area reference only, NOT the plotted property. BE FORWARD Homes ref 71547: 775 sqm, Kigogo, Ilala; asking TZS 650,000,000 (displayed USD 234,959), listed 7 July 2026, checked 18 Dec 2026; last update not stated. Asking price is not a sale or market valuation. Seller describes an existing hall and guesthouse, and suggests hotel, apartments or showroom; this is not planning approval. Deed status, exact boundaries, services and parcel flood risk unverified. Post-flood-mitigation value unavailable. Listing and photos: https://homes.beforward.jp/detail/buy/land/all/tanzania/dar-es-salaam/ilala/kigogo/0-bedroom/71547</description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <Point>
+          <coordinates>
+            39.2437662,-6.8180292,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jangwani Mafuso Area</name>
+        <description>Area reference only, not the exact filmed location or a flood boundary. The Guardian Tanzania video is stamped 15 Dec 2026 and reports floodwaters at Jangwani along Morogoro Road after heavy rain. Checked 18 Dec 2026. This event does not establish parcel risk or flood extent. Video: https://www.instagram.com/reel/Dg94JPwPrSC/</description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <Point>
+          <coordinates>
+            39.2655679,-6.8160638,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
+</script>
+<script>
+const xml=new DOMParser().parseFromString(document.getElementById("kml").textContent.trim(),"application/xml");
+function showText(el,value){let t=(value||"").replace(/<br\s*\/?>/gi,"\n").replace(/<[^>]*>/g,"");const re=/https?:\/\/[^\s<>]+/g;let last=0,m;while((m=re.exec(t))){const url=m[0].replace(/[.,;]+$/,"");el.append(document.createTextNode(t.slice(last,m.index)));const a=document.createElement("a");a.href=url;a.textContent=url;a.target="_blank";a.rel="noopener noreferrer";el.append(a);last=m.index+url.length;re.lastIndex=last}el.append(document.createTextNode(t.slice(last)))}
+const root=xml.getElementsByTagName("Document")[0];if(root){const d=root.getElementsByTagName("description")[0];if(d)showText(document.getElementById("context"),d.textContent)}
+const map=L.map("map",{zoomControl:true});L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Tiles &copy; Esri — Esri, Maxar, Earthstar Geographics and the GIS User Community"}).addTo(map);
+const items=[];const list=document.getElementById("list"),details=document.getElementById("details");
+function select(item){items.forEach(i=>i.button.classList.toggle("active",i===item));details.replaceChildren();const h=document.createElement("h2");h.textContent=item.name;const body=document.createElement("div");showText(body,item.description);details.append(h,body);map.flyTo(item.pos,13);details.scrollIntoView({block:"nearest",behavior:"smooth"})}
+Array.from(xml.getElementsByTagName("Placemark")).forEach(p=>{const n=p.getElementsByTagName("name")[0],d=p.getElementsByTagName("description")[0],point=p.getElementsByTagName("Point")[0];if(!n||!point)return;const c=point.getElementsByTagName("coordinates")[0];if(!c)return;const v=c.textContent.trim().split(",").map(Number);if(!Number.isFinite(v[0])||!Number.isFinite(v[1]))return;const item={name:n.textContent,description:d?d.textContent:"No details available.",pos:[v[1],v[0]]};const button=document.createElement("button");button.className="area";button.type="button";button.textContent=item.name;const sub=document.createElement("small");sub.textContent="Approximate area · View details";button.append(sub);item.button=button;list.append(button);const marker=L.circleMarker(item.pos,{radius:9,color:"#fff",weight:3,fillColor:"#19795f",fillOpacity:1}).addTo(map).bindTooltip(item.name);button.addEventListener("click",()=>select(item));marker.on("click",()=>select(item));items.push(item)});
+if(items.length){map.fitBounds(items.map(i=>i.pos),{padding:[55,55],maxZoom:11})}else{map.setView([-6.8,39.2],10);list.textContent="Area data could not be loaded."}
+</script></body></html>
